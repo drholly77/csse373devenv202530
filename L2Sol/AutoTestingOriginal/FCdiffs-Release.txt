@@ -1,0 +1,19 @@
+Comparing files solutionOutput-Release.txt and YOUROUTPUT-RELEASE.TXT
+***** solutionOutput-Release.txt
+        outgoing: s1 = <10,20,30> and pos = 2
+  Passed UT11Length [3 ms]
+  Passed UT05Add [< 1 ms]
+***** YOUROUTPUT-RELEASE.TXT
+        outgoing: s1 = <10,20,30> and pos = 2
+  Passed UT11Length [2 ms]
+  Passed UT05Add [< 1 ms]
+*****
+
+***** solutionOutput-Release.txt
+     Passed: 11
+ Total time: 0.4970 Seconds
+***** YOUROUTPUT-RELEASE.TXT
+     Passed: 11
+ Total time: 0.4485 Seconds
+*****
+

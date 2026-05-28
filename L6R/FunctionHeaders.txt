@@ -1,0 +1,38 @@
+//
+// For Part 2 - use the following header:
+//
+
+template <class T, class QueueOfT>
+void InjectCapability1<T, QueueOfT>::inject(T& x) 
+//! updates self
+//! clears x
+//! ensures: self = <#x> * #self
+
+//---------------------------------------------------------------------------------------
+
+//
+// For Part 3 - use the following header:
+//
+
+template <class T, class QueueOfT, Boolean(*areEqual)(T&, T&)>
+Integer FindLocOfXCapability1<T, QueueOfT, areEqual>::findLocOfX(T& x)
+//! restores self, x
+//! requires: <x> is substring of self
+//! ensures: there exists k :Integer ((0 <= k < |#self|) and (<x> = #self[k,k+1)) and 
+//!          (findLocationOfX = k))
+
+// "Just in time C++" note on the function header above:
+// You'll see that it has 3 template parameters, T, QueueOfT, and a Boolean function
+// What's new here is how C++ passes functions during template instantiation
+// The '*' in front of areEqual in the header means that what is passed is a pointer (address to)
+// where the actual function is located in memory
+
+//---------------------------------------------------------------------------------------
+
+//
+// For Part 4
+//
+// Reference the file SetEqCapability.hpp found in
+// csse373devenv202x30-yourID\components\include\Set
+// It is recommended that you copy, paste, and morph SetEqCapability.hpp
+// into your new QueueEqCapability1.hpp

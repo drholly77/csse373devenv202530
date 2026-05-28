@@ -1,0 +1,3 @@
+Comparing files solutionOutput-Release.txt and YOUROUTPUT-RELEASE.TXT
+FC: no differences encountered
+

@@ -1,0 +1,19 @@
+Comparing files solutionOutput-Debug.txt and YOUROUTPUT-DEBUG.TXT
+***** solutionOutput-Debug.txt
+        outgoing: s1 = <> and s2 = <10,20,30,40>
+  Passed UT01Constructor [4 ms]
+  Passed UT02Clear [< 1 ms]
+***** YOUROUTPUT-DEBUG.TXT
+        outgoing: s1 = <> and s2 = <10,20,30,40>
+  Passed UT01Constructor [2 ms]
+  Passed UT02Clear [< 1 ms]
+*****
+
+***** solutionOutput-Debug.txt
+     Passed: 11
+ Total time: 0.5128 Seconds
+***** YOUROUTPUT-DEBUG.TXT
+     Passed: 11
+ Total time: 0.5054 Seconds
+*****
+

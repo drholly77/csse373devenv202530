@@ -1,0 +1,6 @@
+VSTest version 17.14.0 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+
+Failed!  - Failed:     1, Passed:    10, Skipped:     0, Total:    11, Duration: 88 ms - L2Sol-Debug.dll (net40)

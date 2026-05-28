@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33424.131
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CapabilityRemoveLast", "CapabilityRemoveLast.vcxproj", "{598E8679-36B6-4A77-896B-13EF803015AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{598E8679-36B6-4A77-896B-13EF803015AF}.Debug|x64.ActiveCfg = Debug|x64
+		{598E8679-36B6-4A77-896B-13EF803015AF}.Debug|x64.Build.0 = Debug|x64
+		{598E8679-36B6-4A77-896B-13EF803015AF}.Debug|x86.ActiveCfg = Debug|Win32
+		{598E8679-36B6-4A77-896B-13EF803015AF}.Debug|x86.Build.0 = Debug|Win32
+		{598E8679-36B6-4A77-896B-13EF803015AF}.Release|x64.ActiveCfg = Release|x64
+		{598E8679-36B6-4A77-896B-13EF803015AF}.Release|x64.Build.0 = Release|x64
+		{598E8679-36B6-4A77-896B-13EF803015AF}.Release|x86.ActiveCfg = Release|Win32
+		{598E8679-36B6-4A77-896B-13EF803015AF}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1633232A-9BA1-4500-AB81-0E6633A64325}
+	EndGlobalSection
+EndGlobal

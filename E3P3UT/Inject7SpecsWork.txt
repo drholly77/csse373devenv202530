@@ -1,0 +1,55 @@
+Expected:<<33,0,1,2>> Actual:<<33,0,1,2>>
+	incoming: q1 = <0,1,2> and k = 33
+pre  temp: <>
+post temp: <>
+receiver = <#x> * #temp[0,|#receiver|) * #receiver[0,|#receiver|-|#temp|)
+receiver = <33> * #temp[0,3) * #receiver[0,3-0)
+receiver = <33> * <>[0,3) * <0,1,2>[0,3)
+receiver = <33> * <> * <0,1,2>
+
+Expected:<<33,0,1,2>> Actual:<<33,-5,0,1>>
+	incoming: q1 = <0,1,2> and k = 33
+pre  temp: <-5>
+post temp: <2>
+receiver = <#x> * #temp[0,|#receiver|) * #receiver[0,|#receiver|-|#temp|)
+receiver = <33> * #temp[0,3) * #receiver[0,3-1)
+receiver = <33> * <-5>[0,3) * <0,1,2>[0,2)
+receiver = <33> * <-5> * <0,1>
+
+
+Expected:<<33,0,1,2>> Actual:<<33,-5,-10,0>>
+	incoming: q1 = <0,1,2> and k = 33
+pre  temp: <-5,-10>
+post temp: <1,2>
+receiver = <#x> * #temp[0,|#receiver|) * #receiver[0,|#receiver|-|#temp|)
+receiver = <33> * #temp[0,3) * #receiver[0,3-2)
+receiver = <33> * <-5,-10>[0,3) * <0,1,2>[0,1)
+receiver = <33> * <-5,-10> * <0>
+
+Expected:<<33,0,1,2>> Actual:<<33,-5,-10,-15>>
+	incoming: q1 = <0,1,2> and k = 33
+pre  temp: <-5,-10,-15>
+post temp: <0,1,2>
+receiver = <#x> * #temp[0,|#receiver|) * #receiver[0,|#receiver|-|#temp|)
+receiver = <33> * #temp[0,3) * #receiver[0,3-3)
+receiver = <33> * <-5,-10,-15>[0,3) * <0,1,2>[0,0)
+receiver = <33> * <-5,-10,-15> * <>
+
+Expected:<<33,0,1,2>> Actual:<<33,-5,-10,-15>>
+	incoming: q1 = <0,1,2> and k = 33
+pre  temp: <-5,-10,-15,-20>
+post temp: <-20,0,1,2>
+receiver = <#x> * #temp[0,|#receiver|) * #receiver[0,|#receiver|-|#temp|)
+receiver = <33> * #temp[0,3) * #receiver[0,3-4)
+receiver = <33> * <-5,-10,-15,-20>[0,3) * <0,1,2>[0,-1)
+receiver = <33> * <-5,-10,-15> * <>        
+     
+
+
+
+
+
+
+
+
+

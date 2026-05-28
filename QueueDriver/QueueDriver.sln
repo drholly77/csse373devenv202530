@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32526.322
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "QueueDriver", "QueueDriver.vcxproj", "{68EE8918-7C31-4A6C-8C16-D1894025FABA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68EE8918-7C31-4A6C-8C16-D1894025FABA}.Debug|x64.ActiveCfg = Debug|x64
+		{68EE8918-7C31-4A6C-8C16-D1894025FABA}.Debug|x64.Build.0 = Debug|x64
+		{68EE8918-7C31-4A6C-8C16-D1894025FABA}.Debug|x86.ActiveCfg = Debug|Win32
+		{68EE8918-7C31-4A6C-8C16-D1894025FABA}.Debug|x86.Build.0 = Debug|Win32
+		{68EE8918-7C31-4A6C-8C16-D1894025FABA}.Release|x64.ActiveCfg = Release|x64
+		{68EE8918-7C31-4A6C-8C16-D1894025FABA}.Release|x64.Build.0 = Release|x64
+		{68EE8918-7C31-4A6C-8C16-D1894025FABA}.Release|x86.ActiveCfg = Release|Win32
+		{68EE8918-7C31-4A6C-8C16-D1894025FABA}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1D6123F1-7027-46F4-A823-230D1F24580A}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,3 @@
+Comparing files solutionOutput-Debug.txt and YOUROUTPUT-DEBUG.TXT
+FC: no differences encountered
+
